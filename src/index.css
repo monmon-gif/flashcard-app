@@ -1,0 +1,26 @@
+:root {
+  font-family: system-ui, "Segoe UI", sans-serif;
+  line-height: 1.55;
+  color-scheme: dark;
+  color: #f5f6f8;
+  background: #141517;
+  --surface: #202226;
+  --border: #3d4047;
+  --muted: #b4bac5;
+  --accent: #b8cdff;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+h1, h2, p, dl, dd { margin: 0; }
+
+button, select, input { font: inherit; }
+
+button { cursor: pointer; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
