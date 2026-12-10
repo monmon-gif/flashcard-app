@@ -25,8 +25,8 @@ h1 {
 .stats dt, .card-label, .progress, legend { color: var(--muted); font-size: 0.875rem; }
 .stats dd { font-size: 1.4rem; font-weight: 700; }
 .stats dd span { font-size: 0.875rem; }
-.correct-text { color: #86dfac; }
-.incorrect-text { color: #ffabab; }
+.correct-text { color: var(--correct); }
+.incorrect-text { color: var(--incorrect); }
 
 .mode { min-inline-size: 0; border: 0; padding: 0; margin: 0; }
 legend { padding: 0; margin-bottom: 0.35rem; }
@@ -63,9 +63,9 @@ legend { padding: 0; margin-bottom: 0.35rem; }
 }
 
 .mode-options input:checked + span {
-  background: #2b3954;
+  background: #edf3ff;
   border-color: var(--accent);
-  color: #e5ecff;
+  color: var(--accent);
 }
 
 .mode-options input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -116,13 +116,13 @@ progress::-moz-progress-bar { background: var(--accent); }
 .answer p + p { margin-top: 0.25rem; }
 
 button { padding: 0.45rem 0.75rem; }
-button:hover { filter: brightness(1.12); }
+button:hover { filter: brightness(0.96); }
 .primary, .grade button { min-height: 3rem; font-weight: 700; }
-.primary { background: var(--accent); color: #14213c; }
-.correct { background: #22603e; border-color: #438460; }
-.incorrect { background: #7d303b; border-color: #a95a64; }
+.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.correct { background: #eaf5ee; border-color: #a6c9b3; color: var(--correct); }
+.incorrect { background: #fceff0; border-color: #dfafb4; color: var(--incorrect); }
 footer { text-align: center; }
-footer p { color: #ffabab; }
+footer p { color: var(--incorrect); }
 .reset { background: transparent; border-color: transparent; color: var(--muted); text-decoration: underline; }
 
 @media (max-width: 480px) {

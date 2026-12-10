@@ -1,13 +1,15 @@
 :root {
   font-family: system-ui, "Segoe UI", sans-serif;
   line-height: 1.55;
-  color-scheme: dark;
-  color: #f5f6f8;
-  background: #141517;
-  --surface: #202226;
-  --border: #3d4047;
-  --muted: #b4bac5;
-  --accent: #b8cdff;
+  color-scheme: light;
+  color: #252a31;
+  background: #f5f6f8;
+  --surface: #fff;
+  --border: #d2d7df;
+  --muted: #535d6b;
+  --accent: #2859a8;
+  --correct: #22603e;
+  --incorrect: #96343e;
 }
 
 * { box-sizing: border-box; }
