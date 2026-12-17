@@ -9,7 +9,8 @@ type History = Record<number, Score>
 
 const wordList: Word[] = words
 const categories = [...new Set(wordList.map(({ category }) => category))]
-const historyKey = 'flashcard-app.history'
+const legacyHistoryKey = 'flashcard-app.history'
+const historyKey = 'flashcard-app.history.v2'
 const zeroScore: Score = { correct: 0, incorrect: 0 }
 
 function isCount(value: unknown): value is number {
@@ -18,12 +19,16 @@ function isCount(value: unknown): value is number {
 
 function loadHistory(): History {
   try {
-    const saved: unknown = JSON.parse(localStorage.getItem(historyKey) ?? '{}')
+    const current = localStorage.getItem(historyKey)
+    const saved: unknown = JSON.parse(current ?? localStorage.getItem(legacyHistoryKey) ?? '{}')
     if (!saved || typeof saved !== 'object' || Array.isArray(saved)) return {}
 
     const history: History = {}
     for (const { id } of wordList) {
-      const score: unknown = (saved as Record<string, unknown>)[id]
+      // The original 95 cards skipped ID 2.
+      const savedId = current === null && id >= 2 && id <= 95 ? id + 1 : id
+      if (current === null && id > 95) continue
+      const score: unknown = (saved as Record<string, unknown>)[savedId]
       if (score && typeof score === 'object' && 'correct' in score && 'incorrect' in score
         && isCount(score.correct) && isCount(score.incorrect)) {
         history[id] = { correct: score.correct, incorrect: score.incorrect }
