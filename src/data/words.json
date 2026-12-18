@@ -574,5 +574,101 @@
     "word": "RFC",
     "description": "Request for Commentsの略。インターネットの通信プロトコルの仕様や運用上の指針などを公開する技術文書シリーズ。全てのRFCが標準規格というわけではない。",
     "category": "ネットワーク"
+  },
+  {
+    "id": 97,
+    "word": "EMS",
+    "description": "Electronics Manufacturing Servicesの略。電子機器メーカーから製品の製造を請け負うサービス。部品調達や組立て、検査なども担う。",
+    "category": "経営戦略"
+  },
+  {
+    "id": 98,
+    "word": "3PL",
+    "description": "Third-Party Logisticsの略。第三者の事業者が荷主企業に物流の改善策を提案し、商品の保管や配送などの物流業務を一括して請け負うこと。",
+    "category": "経営戦略"
+  },
+  {
+    "id": 99,
+    "word": "損益分岐点売上高",
+    "description": "売上高と総費用が等しくなり、利益がゼロになるときの売上高。損益分岐点売上高＝固定費÷（1－変動費率）。",
+    "category": "経営戦略"
+  },
+  {
+    "id": 100,
+    "word": "変動費率",
+    "description": "売上高に占める変動費の割合。変動費率＝変動費÷売上高。",
+    "category": "経営戦略"
+  },
+  {
+    "id": 101,
+    "word": "EVM",
+    "description": "作業の進み具合を金額で表し、進捗とコストを管理する手法。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 102,
+    "word": "PV",
+    "description": "計画価値。現時点までに完了する予定だった作業の予算額。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 103,
+    "word": "EV",
+    "description": "出来高。現時点までに実際に完了した作業の予算額。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 104,
+    "word": "AC",
+    "description": "実コスト。現時点までに実際にかかった費用。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 105,
+    "word": "SV",
+    "description": "スケジュール差異。SV＝EV－PV。負なら予定より遅れている。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 106,
+    "word": "CV",
+    "description": "コスト差異。CV＝EV－AC。負なら予算超過。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 107,
+    "word": "SPI",
+    "description": "スケジュール効率指数。SPI＝EV÷PV。1未満なら予定より遅れている。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 108,
+    "word": "CPI",
+    "description": "コスト効率指数。CPI＝EV÷AC。1未満なら予算超過。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 109,
+    "word": "BAC",
+    "description": "完成時総予算。プロジェクト全体の作業に割り当てた予算の合計。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 110,
+    "word": "EAC",
+    "description": "完成時総コスト見積り。EAC＝AC＋ETC。現在のコスト効率が続く場合はEAC＝BAC÷CPI。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 111,
+    "word": "ETC",
+    "description": "残作業コスト見積り。現在のコスト効率が続く場合はETC＝（BAC－EV）÷CPI。",
+    "category": "プロジェクトマネジメント"
+  },
+  {
+    "id": 112,
+    "word": "フォールトマスキング",
+    "description": "一部が故障しても、その影響が外部に現れないようにする技術。例えば、3台の装置で同じ処理を行い、1台が誤った結果を出しても多数決で正しい結果を出力する。",
+    "category": "ハードウェア"
   }
 ]
